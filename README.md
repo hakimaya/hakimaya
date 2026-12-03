@@ -69,13 +69,15 @@ aya@hakim
 
 </div>
 
+
 ### $ git activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hakimaya&bg_color=0D1117&color=8FB4D9&line=5C81A9&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hakimaya&bg_color=0D1117&color=8FB4D9&line=5C81A9&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph"/>
 
 </div>
+
 
 ---
 
