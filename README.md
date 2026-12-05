@@ -65,7 +65,7 @@ aya@hakim
 
 <div align="center">
 
-<img width="80%" src="https://streak-stats.demolab.com/?user=hakimaya&background=0D1117&border=30363D&ring=5C81A9&fire=8FB4D9&currStreakLabel=8FB4D9&currStreakNum=FFFFFF&sideNums=C9D1D9&sideLabels=8FB4D9&dates=8B949E" alt="GitHub Streak"/>
+<img width="80%" src="https://streak-stats.demolab.com/?user=hakimaya&background=0D1117&border=30363D&ring=5C81A9&fire=8FB4D9&currStreakLabel=8FB4D9&currStreakNum=FFFFFF&sideNums=C9D1D9&sideLabels=8FB4D9&dates=8B949E&v=2" alt="GitHub Streak"/>
 
 </div>
 
