@@ -1,4 +1,3 @@
-<img width="100%" src="./banner.png" alt="Aya Hakim, Programming & Web Development" />
 
 ## Hi, I'm Aya 👋
 
